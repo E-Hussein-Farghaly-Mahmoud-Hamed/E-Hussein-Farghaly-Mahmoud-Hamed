@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hussein Farghaly
 
-<!--
-**hussein47sos/hussein47sos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CNS / Telecom / Protection & Testing Engineer | Data analysis
 
-Here are some ideas to get you started:
+I am an electronics and communications engineer from Egypt.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- CNS ATSEP work, following ICAO Doc 10057 (Air Traffic Safety Electronics Personnel)
+- Protection relay testing
+- Telecom field maintenance
+- Data cleaning, Excel and Power BI reporting
+
+## Certificates
+
+- Cisco Certified Network Associate Industrial (CCNA I), Cisco
+- 5G AND MORE, Telecom Egypt
+- Arduino, Modern Academy Maadi
+- Data Analysis, Creativa innovation hubs
+- Cybersecurity, National Telecommunication Institute (NTI)
+
+## Contact
+
+LinkedIn: https://www.linkedin.com/in/e-hussein-farghaly-mahmoud/
